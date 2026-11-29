@@ -6,7 +6,7 @@ Include:
 
 • Responsive light/dark 39banner ()
 
-• Large centered title: "Hey there, I'm [YOUR_NAME]"
+• Large centered title: "Hey there, I'm [aline jerusha.a]"
 
 • Animated typing text (readme-typing-svg)
 
