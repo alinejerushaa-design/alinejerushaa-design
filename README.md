@@ -1,47 +1,33 @@
-<div align="center">
-
-<img src="banner.png" alt="Aline Jerushaa banner" width="100%">
-
-# Hey there, I'm Aline Jerushaa ✨
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=1E88E5&center=true&vCenter=true&width=520&lines=Designer+%26+Developer;Aesthetic+Web+%26+UI%2FUX;Everything+looks+better+in+blue!" alt="Typing animation">
-
-<br>
-
-<img src="https://img.shields.io/github/followers/alinejerushaa-design?style=for-the-badge&color=1e88e5&labelColor=e3f2fd&logo=github&logoColor=1e88e5" alt="Followers">
-<img src="https://komarev.com/ghpvc/?username=alinejerushaa-design&style=for-the-badge&color=1e88e5&labelColor=e3f2fd" alt="Profile views">
-
-</div>
-
----
-
-## 💙 About Me
-
-Hi! I'm **Aline Jerushaa**, a designer and developer who loves turning creative ideas into clean, modern and responsive web experiences.
-
-- 🔭 Currently working on: **Aesthetic Web & UI/UX Projects**
-- 🌱 Learning: **Modern Frontend Frameworks & Design Systems**
-- 💬 Ask me about: **Web Design, HTML/CSS and Creative Coding**
-- ⚡ Fun fact: **Everything looks better with a touch of blue!**
-
-## 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-1e88e5?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-42a5f5?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-1e88e5?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-42a5f5?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Figma-1e88e5?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/VS_Code-42a5f5?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Git-1e88e5?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<p>
+  <a href="https://github.com/alinejerushaa-design">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F315678326%3Fu%3D44434d0330c5878849a5a5e19fe5cfbf5f3a9477%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F315678326%3Fu%3D44434d0330c5878849a5a5e19fe5cfbf5f3a9477%26v%3D4&amp;mode=light" alt="alinejerushaa-design — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-## 🚀 Projects
+<p>
+  <a href="https://github.com/alinejerushaa-design"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@alinejerushaa-design" height="32"></picture></a>
+  <a href="https://github.com/alinejerushaa-design/record-13"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=record-13&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=record-13&amp;mode=light" alt="record-13" height="32"></picture></a>
+  <a href="https://github.com/alinejerushaa-design?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-Coming soon, check back for my latest work!
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
----
+<p>
+  <a href="https://github.com/alinejerushaa-design/record-13"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=0&amp;r=record-13&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=0&amp;r=record-13&amp;mode=light" alt="record-13" width="49%"></picture></a>&nbsp;<a href="https://github.com/alinejerushaa-design/record-12"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=1&amp;r=record-12&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=1&amp;r=record-12&amp;mode=light" alt="record-12" width="49%"></picture></a>
+</p>
 
-<div align="center">
-  <sub>Made with 💙 and a lot of blue</sub>
-</div>
+<p>
+  <a href="https://github.com/alinejerushaa-design/record-11"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=2&amp;r=record-11&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=2&amp;r=record-11&amp;mode=light" alt="record-11" width="49%"></picture></a>&nbsp;<a href="https://github.com/alinejerushaa-design/calculator-app-manual-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=3&amp;r=calculator-app-manual-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;i=3&amp;r=calculator-app-manual-&amp;mode=light" alt="calculator-app-manual-" width="49%"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/alinejerushaa-design"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=alinejerushaa-design&amp;skin=blueprint-cad&amp;mode=light" alt="alinejerushaa-design's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alinejerushaa-design">GitSkins</a></sub>
